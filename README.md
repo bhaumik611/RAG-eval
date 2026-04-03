@@ -398,3 +398,4 @@ Co-founder, Tatvam AI | Chief Coordinator, Bulls & Bears Finance Club
 ---
 
 *Built entirely with local, free models. No OpenAI API key required to run.*# RAG-eval
+# RAG-eval
